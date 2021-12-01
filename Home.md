@@ -18,8 +18,9 @@ References - Information oriented
 * [[Programming Guide]]
 
 Discussions - Understanding oriented
-[[DTALite tutorial| https://www.youtube.com/channel/UCpwXRD0kEkR5iQ77iCXCNuQ/videos]] by Dr. Xuesong (Simon) Zhou
-[[recent advances| https://www.youtube.com/watch?v=dj6c6h4mWfI]] by Dr.Cafer Avci
+*[[DTALite tutorial| https://www.youtube.com/channel/UCpwXRD0kEkR5iQ77iCXCNuQ/videos]] by Dr. Xuesong (Simon) Zhou
+
+*[[recent advances| https://www.youtube.com/watch?v=dj6c6h4mWfI]] by Dr.Cafer Avci
 * [[Slides introducing DTALite| ]] and [[]]]
 * [[Background & workshop| https://www.youtube.com/channel/UCUHlqojCQ4f7VvqroUhbaFA]] by Jeff Taylor
 * [[In-Depth Video Discussions]]
