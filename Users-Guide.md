@@ -320,7 +320,6 @@ paths p=1 for the primary path, p=2 for the alternative path, see in Figure 3.1
 As each path has two links, path 1 has a free-flow travel time of 20 minutes,
 and path 2 has a free-flow travel time of 30 minutes.
 
-![C:\\Users\\陈陈\\AppData\\Local\\Temp\\msohtmlclip1\\02\\clip_image001.png](media/5e59e1210ffacc89b70fb2dcb887d802.png)
 
 Figure 3.1 illustrative example of two-corridor network
 
